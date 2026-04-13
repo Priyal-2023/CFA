@@ -1,0 +1,3 @@
+Pune is best
+Python version is 3.12
+Nifty is good for investment
